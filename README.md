@@ -20,7 +20,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer+%F0%9F%9A%80;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Flutter+Mobile+Developer+%F0%9F%93%B1;AI-Powered+Application+Builder+%F0%9F%A4%96;Building+things+people+actually+use+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer+%F0%9F%9A%80;AI-powered+valuation+tools+and+marketplaces;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Building+software+that+businesses+run+on+%E2%9C%A8" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -29,14 +29,15 @@
 
 ## 👨🏾‍💻 About Me
 
-> I build production web and mobile platforms that real users depend on daily.
+> I build software that businesses run on.
 
-I work across the full stack — React and Next.js on the frontend, Node.js and PostgreSQL on the backend. I build mobile apps with Flutter and integrate AI APIs including Claude and OpenAI into production systems.
+Full-stack engineer shipping AI-powered valuation tools, marketplaces and farm operations systems, live in production, and ready to work with teams anywhere in the world. React and Next.js on the frontend, Node.js with PostgreSQL or MongoDB on the backend, Flutter for mobile, and Claude and OpenAI APIs in production systems.
 
+- 💼 **Full Stack Engineer at Obai** (U.S.-based AI company): ACV and AI valuation tools used by appraisers across the U.S.
+- 🏠 **Kept House** and 🌱 **Alpheus Global Farms**: full-stack platforms in production
 - 🏆 **2nd Place — Wema Bank Hackaholics 6.0** with IllumiTrust, a bank-facing KYC verification platform
-- 🌍 Based in Ibadan, Nigeria. Working with US and global clients remotely
-- 🚀 Currently building Flutter mobile apps and AI-powered web platforms
-- 💼 Open to full-time remote roles and freelance projects
+- 🌍 Based in Ibadan, Nigeria. Working with U.S. and global teams remotely
+- 🚀 Open to full-time remote roles, relocation and freelance projects
 
 ---
 
@@ -60,7 +61,6 @@ I work across the full stack — React and Next.js on the frontend, Node.js and 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&logoColor=white)
 
 ### 📱 Mobile
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
@@ -69,6 +69,8 @@ I work across the full stack — React and Next.js on the frontend, Node.js and 
 ### 🤖 AI & Integrations
 ![Anthropic](https://img.shields.io/badge/Claude_API-000000?style=for-the-badge&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
 ### 🔧 Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -86,23 +88,30 @@ I work across the full stack — React and Next.js on the frontend, Node.js and 
 <table>
   <tr>
     <td>
+      <strong>🚗 Obai: AI valuation tools for vehicle total-loss claims</strong><br/>
+      ACV tools now billing real customers. Gemini to Claude fallback pipeline that cut a claim from about 1.5 hours to minutes, plus an autonomous research agent with a cross-vendor reviewer and prompt-injection safeguards.<br/>
+      <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Claude</code> <code>Gemini</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
       <strong>🏠 Kept House</strong><br/>
-      Full estate sales platform built end to end. Role-based dashboards, Stripe payments, AI-powered item cataloging, 92/100 PageSpeed score. Real customers use it daily.<br/>
-      <code>React</code> <code>Node.js</code> <code>Supabase</code> <code>Stripe</code> <code>Claude API</code>
+      Estate sales marketplace built end to end. Three user roles, Stripe payments including Apple Pay and Cash App, AI-assisted item cataloging, 92/100 PageSpeed. Real customers use it.<br/>
+      <code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Stripe</code> <code>Zod</code>
     </td>
   </tr>
   <tr>
     <td>
-      <strong>📱 Flutter Production App</strong><br/>
-      Mobile application built for a client with real users actively using it.<br/>
-      <code>Flutter</code> <code>Dart</code> <code>REST APIs</code>
+      <strong>🌱 Alpheus Global Farms: farm management system</strong><br/>
+      Sole developer of a private system for a 2-farm, 3,000-hectare agribusiness. Seven user roles, payroll approvals, purchase orders and an AI supplier-quote reader. Flutter Android build.<br/>
+      <code>Supabase</code> <code>Flutter</code> <code>Vercel</code> <code>Render</code>
     </td>
   </tr>
   <tr>
     <td>
-      <strong>🔍 ASO Audit Agent</strong><br/>
-      AI agent that audits App Store listings end to end — scrapes data, scores 10 dimensions, and delivers a structured audit report.<br/>
-      <code>Claude API</code> <code>TypeScript</code> <code>Node.js</code>
+      <strong>📡 <a href="https://github.com/DevTaiwo18/Memecoin_project-">PumpRadar</a></strong><br/>
+      Solana memecoin tracker. Scheduled data collection every 5 minutes, a safety and momentum scoring engine, and Telegram alerts.<br/>
+      <code>Next.js</code> <code>Node.js</code> <code>MongoDB</code> <code>Telegram Bot API</code>
     </td>
   </tr>
   <tr>
@@ -113,6 +122,8 @@ I work across the full stack — React and Next.js on the frontend, Node.js and 
     </td>
   </tr>
 </table>
+
+Full case studies on the [portfolio](https://adeyemi-portfolio.vercel.app/portfolio).
 
 ---
 
@@ -133,7 +144,7 @@ I work across the full stack — React and Next.js on the frontend, Node.js and 
 
 ## 💬 Ask Me About
 
-`React` `Next.js` `Node.js` `PostgreSQL` `Supabase` `Stripe` `Flutter` `Claude API` `System Architecture` `Real-time Applications` `REST APIs` `Authentication`
+`React` `Next.js` `Node.js` `PostgreSQL` `Supabase` `Stripe` `Flutter` `Claude API` `AI Agents` `System Architecture` `REST APIs` `Authentication`
 
 ---
 
@@ -146,7 +157,7 @@ I work across the full stack — React and Next.js on the frontend, Node.js and 
   <a href="mailto:adeyemitaiwo24434@gmail.com">╰── 📧 adeyemitaiwo24434@gmail.com</a>
 </div>
 <div align="left">
-  <a href="https://www.linkedin.com/in/adeyemi-taiwo-5892082b0/">╰── 🔗 linkedin.com/in/adeyemi-taiwo</a>
+  <a href="https://www.linkedin.com/in/adeyemi-taiwo-5892082b0/">╰── 🔗 linkedin.com/in/adeyemi-taiwo-5892082b0</a>
 </div>
 <div align="left">
   <a href="https://x.com/adeyemiTai4080">╰── 🐦 x.com/adeyemiTai4080</a>
