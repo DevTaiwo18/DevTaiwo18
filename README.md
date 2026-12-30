@@ -20,7 +20,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer+%F0%9F%9A%80;AI-powered+valuation+tools+and+marketplaces;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Building+software+that+businesses+run+on+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer+%F0%9F%9A%80;AI-powered+valuation+tools+and+marketplaces;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Building+software+that+solves+real+business+problems+%E2%9C%A8" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -29,15 +29,21 @@
 
 ## 👨🏾‍💻 About Me
 
-> I build software that businesses run on.
+> I build software that solves real business problems.
 
-Full-stack engineer shipping AI-powered valuation tools, marketplaces and farm operations systems, live in production, and ready to work with teams anywhere in the world. React and Next.js on the frontend, Node.js with PostgreSQL or MongoDB on the backend, Flutter for mobile, and Claude and OpenAI APIs in production systems.
+Full-stack engineer with 3+ years of software development experience, building production web apps, scalable backends and AI-powered products. React and Next.js on the frontend, Node.js with PostgreSQL or MongoDB on the backend, Flutter for mobile, and Claude, Gemini and OpenAI APIs in production systems.
 
-- 💼 **Full Stack Engineer at Obai** (U.S.-based AI company): ACV and AI valuation tools used by appraisers across the U.S.
-- 🏠 **Kept House** and 🌱 **Alpheus Global Farms**: full-stack platforms in production
-- 🏆 **2nd Place — Wema Bank Hackaholics 6.0** with IllumiTrust, a bank-facing KYC verification platform
-- 🌍 Based in Ibadan, Nigeria. Working with U.S. and global teams remotely
-- 🚀 Open to full-time remote roles, relocation and freelance projects
+**Full-time**
+- 💼 **Obai**, Full Stack Engineer (Sep 2024 – present). U.S.-based AI company. ACV and AI valuation tools used by appraisers across the U.S.
+
+**Contract**
+- 🏠 **Kept House Estate Sales**, Software Developer (Sep 2025 – present). Estate sales marketplace in production.
+- 🌱 **Alpheus Global Farms**, Full-Stack Developer (May 2026 – present). Farm management system, sole developer.
+
+**Also**
+- 🏆 **2nd Place, Wema Bank Hackaholics 6.0** with IllumiTrust, a bank-facing KYC verification platform
+- 🌍 Based in Ibadan, Nigeria
+- 🚀 Open to international remote roles, relocation and freelance projects
 
 ---
 
@@ -51,7 +57,6 @@ Full-stack engineer shipping AI-powered valuation tools, marketplaces and farm o
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
 ![Shadcn](https://img.shields.io/badge/Shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
@@ -88,23 +93,23 @@ Full-stack engineer shipping AI-powered valuation tools, marketplaces and farm o
 <table>
   <tr>
     <td>
-      <strong>🚗 Obai: AI valuation tools for vehicle total-loss claims</strong><br/>
+      <strong>🚗 Obai (full-time): AI valuation tools for vehicle total-loss claims</strong><br/>
       ACV tools now billing real customers. Gemini to Claude fallback pipeline that cut a claim from about 1.5 hours to minutes, plus an autonomous research agent with a cross-vendor reviewer and prompt-injection safeguards.<br/>
       <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Claude</code> <code>Gemini</code>
     </td>
   </tr>
   <tr>
     <td>
-      <strong>🏠 Kept House</strong><br/>
+      <strong>🏠 Kept House Estate Sales (contract)</strong><br/>
       Estate sales marketplace built end to end. Three user roles, Stripe payments including Apple Pay and Cash App, AI-assisted item cataloging, 92/100 PageSpeed. Real customers use it.<br/>
       <code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Stripe</code> <code>Zod</code>
     </td>
   </tr>
   <tr>
     <td>
-      <strong>🌱 Alpheus Global Farms: farm management system</strong><br/>
+      <strong>🌱 Alpheus Global Farms (contract): farm management system</strong><br/>
       Sole developer of a private system for a 2-farm, 3,000-hectare agribusiness. Seven user roles, payroll approvals, purchase orders and an AI supplier-quote reader. Flutter Android build.<br/>
-      <code>Supabase</code> <code>Flutter</code> <code>Vercel</code> <code>Render</code>
+      <code>Next.js</code> <code>Supabase</code> <code>Flutter</code> <code>Vercel</code> <code>Render</code>
     </td>
   </tr>
   <tr>
@@ -150,21 +155,11 @@ Full case studies on the [portfolio](https://adeyemi-portfolio.vercel.app/portfo
 
 ## 📫 Let's Connect
 
-<div align="left">
-  <a href="https://adeyemi-portfolio.vercel.app">╰── 🌐 adeyemi-portfolio.vercel.app</a>
-</div>
-<div align="left">
-  <a href="mailto:adeyemitaiwo24434@gmail.com">╰── 📧 adeyemitaiwo24434@gmail.com</a>
-</div>
-<div align="left">
-  <a href="https://www.linkedin.com/in/adeyemi-taiwo-5892082b0/">╰── 🔗 linkedin.com/in/adeyemi-taiwo-5892082b0</a>
-</div>
-<div align="left">
-  <a href="https://x.com/adeyemiTai4080">╰── 🐦 x.com/adeyemiTai4080</a>
-</div>
-<div align="left">
-  <a href="https://www.instagram.com/devtaiwo18/">╰── 📸 instagram.com/devtaiwo18</a>
-</div>
+- 🌐 [adeyemi-portfolio.vercel.app](https://adeyemi-portfolio.vercel.app)
+- 📧 [adeyemitaiwo24434@gmail.com](mailto:adeyemitaiwo24434@gmail.com)
+- 🔗 [linkedin.com/in/adeyemi-taiwo-5892082b0](https://www.linkedin.com/in/adeyemi-taiwo-5892082b0/)
+- 🐦 [x.com/adeyemiTai4080](https://x.com/adeyemiTai4080)
+- 📸 [instagram.com/devtaiwo18](https://www.instagram.com/devtaiwo18/)
 
 ---
 
